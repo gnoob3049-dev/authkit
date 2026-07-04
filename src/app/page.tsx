@@ -69,8 +69,10 @@ function getRouteSnapshot() {
   return currentRoute;
 }
 
+const SERVER_SNAPSHOT: { page: PageName; params: Record<string, string> } = { page: 'landing', params: {} };
+
 function getServerSnapshot() {
-  return { page: 'landing' as PageName, params: {} as Record<string, string> };
+  return SERVER_SNAPSHOT;
 }
 
 function useHashRoute() {
